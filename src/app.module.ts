@@ -5,6 +5,7 @@ import { PrismaModule } from './prisma/prisma.module.js';
 import { PostModule } from './post/post.module';
 import { ConfigModule } from '@nestjs/config';
 import { UserModule } from './user/user.module';
+import { ModelsModule } from './models/models.module';
 
 @Module({
   imports: [
@@ -14,6 +15,7 @@ import { UserModule } from './user/user.module';
       isGlobal: true,
     }),
     UserModule,
+    ModelsModule,
   ],
   controllers: [AppController],
   providers: [AppService],
