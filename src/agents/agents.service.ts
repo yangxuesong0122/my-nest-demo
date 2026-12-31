@@ -14,7 +14,7 @@ import { z } from 'zod';
 @Injectable()
 export class AgentsService {
   private llm = new ChatOllama({
-    model: config.ollama.chatModel, // 使用  Ollama 上已经安装好的模型
+    model: config.ollama.chatModel, // 使用 Ollama 上已经安装好的模型
     temperature: config.ollama.temperature, // 温度参数，控制生成文本的随机性
     baseUrl: config.ollama.host, // Ollama 的服务器地址
     think: false, // 开启思考模式，模型会在生成回答前先进行思考，适合复杂问题的回答
